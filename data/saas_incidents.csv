@@ -1,0 +1,7 @@
+incident_id,platform,severity,status,reported_by,description
+INC-2001,SecureWatch,High,Open,Airbus Defence EMEA,API timeout on imagery search requests exceeding 30s
+INC-2002,GBDX Platform,Medium,Investigating,Thales Group France,Tile rendering failure for high-resolution archive imagery
+INC-2003,Maxar ARD,Low,Resolved,Leonardo S.p.A Italy,Metadata export format inconsistency in GeoJSON output
+INC-2004,SecureWatch,High,Open,BAE Systems UK,Authentication token expiry not refreshing for SSO users
+INC-2005,Maxar Precision3D,Medium,Open,KSAT Norway,DEM data gaps in Nordic coastal region coverage
+INC-2006,EarthWatch Archive,Low,Resolved,QinetiQ UK,Search filter not persisting between sessions

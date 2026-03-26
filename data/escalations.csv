@@ -1,0 +1,5 @@
+escalation_id,case_id,escalated_to,reason,status,days_open
+ESC-4001,CS-1001,Engineering,API performance degradation,Pending,3
+ESC-4002,CS-1003,Platform Team,SSO authentication failure,Pending,2
+ESC-4003,CS-1005,Sales Engineering,Complex feasibility assessment,In Progress,5
+ESC-4004,CS-1012,Regional Manager,SLA breach risk - AF region,Pending,1

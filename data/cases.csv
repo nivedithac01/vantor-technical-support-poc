@@ -1,0 +1,13 @@
+case_id,customer,region,priority,type,status,sla_risk,assigned_to
+CS-1001,Airbus Defence EMEA,EMEA,P1,Technical Support,Open,true,Sarah Chen
+CS-1002,BAE Systems UK,EMEA,P2,Order Query,Open,false,James Wilson
+CS-1003,Thales Group France,EMEA,P1,SaaS Platform,Open,true,Sarah Chen
+CS-1004,Leonardo S.p.A Italy,EMEA,P3,Image Quality,Open,false,Maria Santos
+CS-1005,MBDA Systems UK,EMEA,P2,Feasibility Request,Open,true,James Wilson
+CS-1006,Saab AB Sweden,EMEA,P4,Training Request,Open,false,Ahmed Hassan
+CS-1007,Rheinmetall Germany,EMEA,P2,Technical Support,Open,false,Sarah Chen
+CS-1008,Dassault Aviation FR,EMEA,P3,Order Query,Open,false,Maria Santos
+CS-1009,QinetiQ UK,EMEA,P1,SaaS Platform,Closed,false,James Wilson
+CS-1010,Elbit Systems IL,MEA,P2,Image Quality,Open,false,Ahmed Hassan
+CS-1011,KSAT Norway,EMEA,P3,Archive Request,Open,false,Maria Santos
+CS-1012,Denel SOC SA,AF,P2,Technical Support,Open,true,Ahmed Hassan

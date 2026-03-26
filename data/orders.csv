@@ -1,0 +1,9 @@
+order_id,customer,product,status,qc_status,region,value
+ORD-3001,Airbus Defence EMEA,WorldView-3 Tasking,In Progress,Pending,EMEA,$45000
+ORD-3002,BAE Systems UK,Archive Imagery Bundle,Delivered,Passed,EMEA,$12000
+ORD-3003,Thales Group France,Precision3D Data,In Progress,Pending,EMEA,$28000
+ORD-3004,Rheinmetall Germany,WorldView-2 Archive,Quoted,N/A,EMEA,$8500
+ORD-3005,Elbit Systems IL,Vivid Basemap,In Progress,Passed,MEA,$35000
+ORD-3006,Denel SOC SA,WorldView-3 Tasking,Quoted,N/A,AF,$22000
+ORD-3007,KSAT Norway,ARD Subscription,Delivered,Passed,EMEA,$18000
+ORD-3008,Saab AB Sweden,Archive Imagery Bundle,In Progress,Pending,EMEA,$15000
